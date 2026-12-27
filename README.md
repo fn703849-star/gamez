@@ -18,3 +18,4 @@
 ارفع المجلد إلى GitHub ثم اربطه بـ Netlify (أو استخدم `netlify deploy --build --prod`).
 لا تستخدم السحب والإفلات لمجلد الملفات، لأنه لا يثبّت المكتبات ولا يشغّل دالة الصوت.
 my name is walid
+i love you

@@ -1,0 +1,48 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap');
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'Inter', sans-serif;
+  --font-display: 'Space Grotesk', sans-serif;
+  --color-base: #0c0c12;
+  --color-panel: #12121b;
+  --color-tile: #161620;
+  --color-line: #282735;
+  --color-muted: #a6a5b8;
+  --color-accent: #b6a2ff;
+  --color-blueglow: #88c9ff;
+}
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    background: var(--color-base);
+    color: #f7f6fd;
+    font-family: var(--font-sans);
+    font-size: 14px;
+    color-scheme: dark;
+  }
+
+  button:not(:disabled) { cursor: pointer; }
+  ::selection { background: #7c49eb; color: white; }
+
+  :where(a, button, input, select, textarea, summary, [role='button'], [role='tab']):focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 2px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      scroll-behavior: auto !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
